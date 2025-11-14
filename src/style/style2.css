@@ -1,0 +1,45 @@
+body {
+    background: url("../img/old-parchment-paper-sheet-vintage-aged-or-texture-background-png.png");
+    font-family: Georgia, serif;
+
+}
+article {
+    background: rgba(255,255,240,0.8);
+    padding: 15px;
+    border: 1px solid #444;
+    margin-bottom: 15px;
+}
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #600;
+}
+nav a {
+    margin: 0 10px;
+    color: #c00;
+    text-decoration: none;
+}
+h1{
+    color: red;
+}
+
+
+.faction-grid {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.faction-card {
+    background: rgba(255,255,240,0.85);
+    border: 2px solid #444;
+    padding: 15px;
+}
+
+.faction-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}

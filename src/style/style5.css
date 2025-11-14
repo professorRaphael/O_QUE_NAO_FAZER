@@ -1,0 +1,105 @@
+body {
+    background: #fff;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+/* Container */
+.carousel-container {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    overflow: hidden; /* impede imagens passarem por cima */
+    border-radius: 6px;
+}
+
+/* Área do carrossel */
+.carousel {
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+/* Cada slide ocupa 100% da largura */
+.slide {
+    min-width: 100%;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* corta imagens muito altas */
+    background: #000; /* cria borda de fundo */
+}
+
+/* Imagens redimensionadas corretamente */
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    /* cobre o espaço sem distorcer */
+}
+
+/* Botões */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    border-radius: 5px;
+    z-index: 10; /* não fica atrás das imagens */
+}
+
+.carousel-btn:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+.left {
+    left: 10px;
+}
+
+.right {
+    right: 10px;
+}
+
+/* Torna o carrossel mais suave no mobile */
+@media (max-width: 600px) {
+    .carousel-container {
+        width: 100%;
+    }
+
+    .carousel-btn {
+        padding: 8px;
+        font-size: 1.2rem;
+    }
+}
+
+article {
+    background: rgba(255,255,240,0.8);
+    padding: 15px;
+    border: 1px solid #444;
+    margin-bottom: 15px;
+}
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #600;
+}
+nav a {
+    margin: 0 10px;
+    color: #c00;
+    text-decoration: none;
+}
+h1{
+    color: red;
+}

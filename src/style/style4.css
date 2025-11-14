@@ -1,0 +1,30 @@
+body {
+    background: #f0f0f0;
+    font-family: Arial;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-left: 5px solid #0033aa;
+}
+article {
+    background: rgba(255,255,240,0.8);
+    padding: 15px;
+    border: 1px solid #444;
+    margin-bottom: 15px;
+}
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #600;
+}
+nav a {
+    margin: 0 10px;
+    color: #c00;
+    text-decoration: none;
+}
+h1{
+    color: red;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Warhammer Old World - Início</title>
+    <link rel="stylesheet" href="../style/style1.css">
+    <script src="../script/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Warhammer: The Old World</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="factions.html">Facções</a>
+            <a href="battles.html">Batalhas</a>
+            <a href="heroes.html">Heróis</a>
+            <a href="gallery.html">Galeria</a>
+        </nav>
+    </header>
+
+    <!-- MODAL DO IMPERADOR -->
+    <div id="modalImperador" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>O Imperador Karl Franz</h2>
+            <img src="../img/KarlFranz.jpg" alt="Karl Franz" class="imperador-img">
+            <p>“Por Sigmar! Pela defesa do Império!”</p>
+        </div>
+    </div>
+
+    <section class="intro">
+        <h2>Bem-vindo ao Velho Mundo</h2>
+        <p>Explore a guerra eterna entre impérios, monstros e magia antiga.</p>
+        <button onclick="openModal()">Saudar o Imperador</button>
+    </section>
+
+    <footer>
+        <p>© 2025 Old World Project</p>
+    </footer>
+</body>
+
+</html>
