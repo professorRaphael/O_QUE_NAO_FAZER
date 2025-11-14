@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <title>Heróis do Old World</title>
+    <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
     <link rel="stylesheet" href="../style/style4.css">
 </head>
 <body>
+
 <header>
-    <h1>Heróis Lendários</h1>
+    <h1>Warhammer: The Old World</h1>
     <nav>
         <a href="index.html">Início</a>
         <a href="factions.html">Facções</a>
@@ -17,23 +19,59 @@
     </nav>
 </header>
 
-<section class="heroes">
-    <div class="card">
-        <h2>Karl Franz</h2>
-        <p>Imperador lendário, portador de Ghal Maraz.</p>
+<section class="hero-section">
+
+    <!-- ===================== FACÇÃO ===================== -->
+    <div class="faction-block">
+        <button class="faction-toggle">Império</button>
+
+        <div class="faction-content">
+            <div class="hero-card" data-hero="karl-franz">
+                <img src="../img/heroes/karlfranz.png" alt="">
+                <h3>Karl Franz</h3>
+            </div>
+
+            <div class="hero-card" data-hero="volkmar">
+                <img src="../img/heroes/volkmar.png" alt="">
+                <h3>Volkmar, o Austero</h3>
+            </div>
+        </div>
     </div>
 
-    <div class="card">
-        <h2>Eltharion</h2>
-        <p>O Ceifeiro Branco, honra dos Altos Elfos.</p>
+    <!-- ===================== OUTRA FACÇÃO ===================== -->
+    <div class="faction-block">
+        <button class="faction-toggle">Altos Elfos</button>
+
+        <div class="faction-content">
+            <div class="hero-card" data-hero="eltharion">
+                <img src="../img/heroes/eltharion.png" alt="">
+                <h3>Eltharion</h3>
+            </div>
+
+            <div class="hero-card" data-hero="tyrion">
+                <img src="../img/heroes/tyrion.png" alt="">
+                <h3>Tyrion</h3>
+            </div>
+        </div>
     </div>
 
-    <div class="card">
-        <h2>Ungrim Ironfist</h2>
-        <p>Rei Matador dos Anões.</p>
-    </div>
 </section>
 
-<footer><p>© 2025 Old World Project</p></footer>
+<!-- ===================== MODAL ===================== -->
+<div id="hero-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+
+        <img id="modal-img" src="" alt="">
+        <h2 id="modal-name"></h2>
+        <p id="modal-desc"></p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Old World Project</p>
+</footer>
+
+<script src="../script/heroes.js"></script>
 </body>
 </html>
